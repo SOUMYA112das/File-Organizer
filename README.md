@@ -1,0 +1,1 @@
+The program automates file organization by scanning a directory, identifying files by their extensions, categorizing them using a predefined dictionary, creating category-specific folders, and moving files into them using os and shutil.
